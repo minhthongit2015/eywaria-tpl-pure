@@ -1,0 +1,27 @@
+{
+  "name": "@eywaria-tpl-pure/test",
+  "version": "1.0.0",
+  "description": "Centralized test suite for eywarian, client, core, and app — no production package ships its own tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@eywaria/eywaria-client": "workspace:*",
+    "@eywaria/eywaria-core": "workspace:*",
+    "@eywaria/eywarian-core": "workspace:*",
+    "@eywaria-tpl-pure/app": "workspace:*",
+    "@eywaria-tpl-pure/client": "workspace:*",
+    "@eywaria-tpl-pure/core": "workspace:*",
+    "@eywaria-tpl-pure/eywarian": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.21",
+    "typescript": "6.0.3",
+    "vitest": "4.1.7"
+  }
+}

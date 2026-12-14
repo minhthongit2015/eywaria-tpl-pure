@@ -1,0 +1,30 @@
+{
+  "$schema": "../../eywaria/packages/system/cli/registry-cli/schema/eywaria.registration.schema.json",
+  "schemaVersion": 1,
+  "eywarians": [
+    {
+      "eywarianId": "eywaria-tpl-pure",
+      "displayName": "Pure eywarian",
+      "kind": "standalone",
+      "definitions": ["packages/eywarian/src"],
+      "layer": {
+        "mode": "inherit"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "id": "eywaria-tpl-pure-server",
+      "name": "Pure eywarian",
+      "kind": "server",
+      "path": "packages/app",
+      "eywarian": "eywaria-tpl-pure",
+      "channels": ["web-cdn"],
+      "build": {
+        "command": "pnpm build",
+        "output": "dist",
+        "start": "pnpm start"
+      }
+    }
+  ]
+}
