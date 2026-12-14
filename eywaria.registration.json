@@ -16,7 +16,7 @@
     {
       "id": "eywaria-tpl-pure-server",
       "name": "Pure eywarian",
-      "kind": "server",
+      "kind": "worker",
       "path": "packages/app",
       "eywarian": "eywaria-tpl-pure",
       "channels": ["web-cdn"],
